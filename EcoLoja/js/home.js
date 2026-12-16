@@ -1,0 +1,1 @@
+document.getElementById("featured-products").innerHTML = produtos.slice(0,3).map(criarCard).join("");
