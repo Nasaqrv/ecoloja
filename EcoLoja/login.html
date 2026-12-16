@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1f5138">
+  <title>EcoVida | Acesse sua conta</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+  <main class="page">
+    <section class="welcome-panel" aria-label="Apresentação do EcoVida">
+      <div class="brand"><a href="index.html" style="color:inherit;text-decoration:none">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none"><path d="M26.5 5.5C16 5.5 7 9.2 7 18.2c0 4.5 3 7.3 7.1 7.3 8.8 0 12.4-9.8 12.4-20Z" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M5 27c4.4-6.5 9.2-10.4 16.3-14.2" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+        </span>
+        <span>EcoVida</span>
+      </a></div>
+
+      <div class="welcome-copy">
+        <span class="eyebrow"><span class="eyebrow-dot"></span> UM FUTURO MAIS VERDE COMEÇA AQUI</span>
+        <h1>Pequenas atitudes transformam <em>o futuro.</em></h1>
+        <p>Faça parte de uma comunidade que acredita em um planeta mais sustentável. Cada escolha consciente faz a diferença.</p>
+
+        <div class="benefits">
+          <div class="benefit">
+            <span class="benefit-icon">✳</span>
+            <div><strong>Consciência ambiental</strong><small>Aprenda hábitos melhores para o planeta.</small></div>
+          </div>
+          <div class="benefit">
+            <span class="benefit-icon">↗</span>
+            <div><strong>Sustentabilidade</strong><small>Transforme boas ideias em atitudes.</small></div>
+          </div>
+          <div class="benefit">
+            <span class="benefit-icon">♡</span>
+            <div><strong>Comunidade</strong><small>Conecte-se com pessoas que fazem a diferença.</small></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="nature-art" aria-hidden="true">
+        <div class="sun"></div>
+        <div class="hill hill-back"></div>
+        <div class="hill hill-front"></div>
+        <div class="plant plant-one"><i></i><i></i><b></b></div>
+        <div class="plant plant-two"><i></i><i></i><b></b></div>
+        <div class="plant plant-three"><i></i><i></i><b></b></div>
+      </div>
+      <p class="panel-footer">Cuidar do planeta é cuidar do nosso amanhã.</p>
+    </section>
+
+    <section class="login-panel" aria-label="Área de acesso">
+      <div class="form-wrap">
+        <div class="mobile-brand">
+          <span class="brand-icon" aria-hidden="true">✿</span><strong>EcoVida</strong>
+        </div>
+        <div class="form-heading">
+          <span class="welcome-label">QUE BOM TER VOCÊ AQUI</span>
+          <h2 id="form-title">Bem-vindo ao EcoVida!</h2>
+          <p id="form-subtitle">Acesse sua conta para continuar sua jornada.</p>
+        </div>
+
+        <form id="auth-form">
+          <div class="field" id="name-field">
+            <label for="name">Nome completo</label>
+            <div class="input-wrap">
+              <span class="input-icon" aria-hidden="true">♙</span>
+              <input id="name" name="name" type="text" placeholder="Como podemos te chamar?" autocomplete="name">
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="email">E-mail</label>
+            <div class="input-wrap">
+              <span class="input-icon" aria-hidden="true">✉</span>
+              <input id="email" name="email" type="email" placeholder="seuemail@exemplo.com" autocomplete="email" required>
+            </div>
+          </div>
+
+          <div class="field">
+            <div class="label-row"><label for="password">Senha</label><a href="#" id="forgot-link">Esqueceu a senha?</a></div>
+            <div class="input-wrap">
+              <span class="input-icon" aria-hidden="true">♧</span>
+              <input id="password" name="password" type="password" placeholder="Digite sua senha" autocomplete="current-password" required minlength="6">
+              <button class="show-password" type="button" id="toggle-password" aria-label="Mostrar senha">Mostrar</button>
+            </div>
+          </div>
+
+          <button class="submit-button" type="submit" id="submit-button">Entrar na minha conta <span>→</span></button>
+          <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="divider"><span>OU</span></div>
+        <p class="signup-prompt"><span id="switch-text">Ainda não tem uma conta?</span> <button type="button" id="switch-mode">Cadastre-se</button></p>
+        <p class="privacy-note">Ao continuar, você concorda com nossos <a href="#">Termos de uso</a> e <a href="#">Política de privacidade</a>.</p>
+      </div>
+      <div class="bottom-note"><span>♧</span> Juntos por um mundo melhor.</div>
+    </section>
+  </main>
+  <script src="js/login.js"></script>
+</body>
+</html>
